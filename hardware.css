@@ -76,7 +76,7 @@ nav .selected::after {content:"";position:absolute;bottom:-.06em;left:0;right:0;
 .deck {margin:1.35cqw 0 0;width:min(100%,410px);aspect-ratio:476/215}
 .deck-key {top:16.27907%;height:49.767442%}
 #windows {left:8.193277%;width:42.857143%}
-#android {left:50.420168%;width:42.436975%}
+#macos {left:50.420168%;width:42.436975%}
 .deck-key:not(.ready) .keycap img {filter:grayscale(1) sepia(.18) brightness(.81)}
 .deck-key:not(.ready) .legend {color:#28261f}
 .legend {position:absolute;top:60%;left:3%;width:94%;font:900 4.15cqw/1.15 "Arial Narrow","Microsoft YaHei",system-ui,sans-serif;letter-spacing:-.065em;white-space:nowrap;transform:scaleX(.9);color:#13120b}

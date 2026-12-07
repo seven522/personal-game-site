@@ -1,6 +1,6 @@
 // Each cartridge runs in its own iframe so changing games releases the previous engine.
 const packs = {
-  'monster-paradise': {size:58664996, revision:'469ebaf6'},
+  'monster-paradise': {size:50123412, revision:'bd8d5e35'},
   beastmaster: {size:43572228, revision:'da7e0430'}
 };
 const id = new URLSearchParams(location.search).get('game');

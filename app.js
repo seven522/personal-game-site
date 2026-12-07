@@ -1,4 +1,4 @@
-import { games, applyTheme } from './catalog.js?v=20261126.1';
+import { games, applyTheme } from './catalog.js?v=20261207.1';
 import { setupViewer } from './viewer.js?v=20261124.4';
 import { setupTelevision } from './trial-case.js?v=20261126.1';
 
@@ -44,7 +44,7 @@ function select(game) {
     if (games[index]) slot.setAttribute('aria-pressed', String(games[index] === game));
   });
   clearPlatformStatus();
-  for (const id of ['windows','android']) {
+  for (const id of ['windows','macos']) {
     const key = $(id);
     const available = Boolean(platformURL(id));
     const label = available ? '下载' : game.pending;
@@ -74,7 +74,7 @@ slots.forEach((slot, index) => {
     select(game);
   };
 });
-for (const id of ['windows','android']) {
+for (const id of ['windows','macos']) {
   const key = $(id);
   key.onclick = () => {
     const url = platformURL(id);
